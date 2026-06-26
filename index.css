@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   
+    
+}
+
+.navbar{
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    color: aliceblue;
+    background-color: #000000;
+    
+}
+
+.showcasesection
+{
+    width: 100%;
+    overflow-x: hidden;
+    box-sizing: content-box;
+}
+.greet{
+    overflow-x: hidden;
+}
+
+@media screen and (min-width:760px) {
+    .greet img{
+        margin-left: 5dvw;
+    }
+    
+}
